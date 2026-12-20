@@ -2,16 +2,19 @@
 
 Complete design files for a Arduino Shield PCB, built with SMD components, and created using [EasyEDA Pro](https://pro.easyeda.com/).
 
+![Project Colors Demo](.github/imgs/repo-img.png) 
+
 ## Project Structure
 
 ```
 hardware/
 ├── schematic/        # EasyEDA schematic (Arduino_Shield.sch.json)
 ├── pcb/              # EasyEDA PCB layout (Arduino_Shield.pcb.json)
-├── libraries/        # Custom symbol and footprint (MH_7.5x2.7MM)
+├── libraries/        # Custom symbol and footprint
 ├── datasheets/       # Component datasheets
 └── manufacturing/    # Gerbers, drill files, BOM and pick-and-place
 case/                 # 3D model of the enclosure (.step)
+firmware/             # Source code and compiled firmware
 ```
 
 ## Getting Started
